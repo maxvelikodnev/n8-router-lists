@@ -1,0 +1,56 @@
+{
+  "cloudfront": {
+    "domain": "cloudfront.net",
+    "networks": 217,
+    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
+    "sha256": "fd24092932e7fcafd99d73df6d588f980f079eba47450bf206d26a25d8c56f38",
+    "sources": {
+      "community": {
+        "networks": 183,
+        "sha256": "ac73fb5664b727d2d896359d1243024db89a28a08bcbd03abd165c29e5213b50",
+        "url": "https://podkop.b-cdn.net/cloudfront.srs"
+      },
+      "tachyon": {
+        "networks": 217,
+        "sha256": "14cd1aa904851b663015d12619ac5150d698c60cb93ce1917c02944b6f306af2",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/cloudfront.srs"
+      }
+    }
+  },
+  "digitalocean": {
+    "domain": "digitalocean.com",
+    "networks": 195,
+    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
+    "sha256": "623799c1173cd6f883033160e9ba089988e7f6f04267da4a3aba939c195a66d1",
+    "sources": {
+      "community": {
+        "networks": 170,
+        "sha256": "858579f017707579669db18ae8efd3215cb474cf6d961e1a7f4ed791baef8830",
+        "url": "https://podkop.b-cdn.net/digitalocean.srs"
+      },
+      "tachyon": {
+        "networks": 195,
+        "sha256": "45e7ffc90501ee91255241327d14308284f812f96b05e5607a7115925b066ec3",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/digitalocean.srs"
+      }
+    }
+  },
+  "hetzner": {
+    "domain": "hetzner.com",
+    "networks": 96,
+    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
+    "sha256": "6c1ee9f5d81c9460e212d060f06f9b6b2c6a6737c800c61ce151cd5a74903a90",
+    "sources": {
+      "community": {
+        "networks": 82,
+        "sha256": "7cbc75b93d4bc27eb69eba4cd679c99bccd33cac938cac6fc0f1268a2ff77b53",
+        "url": "https://podkop.b-cdn.net/hetzner.srs"
+      },
+      "tachyon": {
+        "networks": 95,
+        "sha256": "10002bdf5c4b7eb10f6a05902967e2538e36d8c08cf4e71371d6aac7803ac479",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/hetzner.srs"
+      }
+    }
+  }
+}

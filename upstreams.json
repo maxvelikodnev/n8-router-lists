@@ -1,0 +1,11 @@
+{
+  "sources": {
+    "tachyon": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/{id}.srs",
+    "community": "https://podkop.b-cdn.net/{id}.srs"
+  },
+  "services": {
+    "cloudfront": "cloudfront.net",
+    "digitalocean": "digitalocean.com",
+    "hetzner": "hetzner.com"
+  }
+}
