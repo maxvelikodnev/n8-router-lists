@@ -1,17 +1,67 @@
 {
-  "cloudfront": {
-    "domain": "cloudfront.net",
-    "networks": 217,
-    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
-    "sha256": "fd24092932e7fcafd99d73df6d588f980f079eba47450bf206d26a25d8c56f38",
+  "anime": {
+    "domain": null,
+    "domains": 68,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "5515e28e9e95899b8f4080a89eddec23672b72d3a3a355b6598eb4dd02a857b7",
     "sources": {
       "community": {
-        "networks": 183,
+        "sha256": "0bc97d59066be1c860d67e5ec7edd806be7d8e6d9a9773d8a8edd3f6ececa087",
+        "url": "https://podkop.b-cdn.net/anime.srs"
+      },
+      "tachyon": {
+        "sha256": "f0ea42eb591c341ce1ede4753bb7ced68aeadf91cbd848f40817aa82ef456457",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/anime.srs"
+      }
+    }
+  },
+  "block": {
+    "domain": null,
+    "domains": 1034,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "770186ef826499b1fe34eb417e722b7b259ca574cd827d3697f1a2b613782a4e",
+    "sources": {
+      "community": {
+        "sha256": "12f30ee95cb5d6d3c0d0ad937b0b6aa2ef04ac1c553c2b048fcad106eec0429f",
+        "url": "https://podkop.b-cdn.net/block.srs"
+      },
+      "tachyon": {
+        "sha256": "c09604d0017d32723377ec8059dec1560f3959268db922b9f84ce2608ced5645",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/block.srs"
+      }
+    }
+  },
+  "cloudflare": {
+    "domain": null,
+    "domains": 4,
+    "networks": 22,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "4dd635737c470d45e4631219250f1b6ddf59b8fcca92d6402763972ae1b64fe2",
+    "sources": {
+      "community": {
+        "sha256": "fbf51d38de31d609385363434d2018351911a59ba87b23ecba772105479cb28a",
+        "url": "https://podkop.b-cdn.net/cloudflare.srs"
+      },
+      "tachyon": {
+        "sha256": "01bead417c860d9e2b1fd183fa0a01049e17d7064e5f926b3dea531542cac7b5",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/cloudflare.srs"
+      }
+    }
+  },
+  "cloudfront": {
+    "domain": "cloudfront.net",
+    "domains": 1,
+    "networks": 217,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "b8afdc14c3f0d40f1066b4a1cec5170181e3e335b35a8a33a92fa992981280ce",
+    "sources": {
+      "community": {
         "sha256": "ac73fb5664b727d2d896359d1243024db89a28a08bcbd03abd165c29e5213b50",
         "url": "https://podkop.b-cdn.net/cloudfront.srs"
       },
       "tachyon": {
-        "networks": 217,
         "sha256": "14cd1aa904851b663015d12619ac5150d698c60cb93ce1917c02944b6f306af2",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/cloudfront.srs"
       }
@@ -19,37 +69,324 @@
   },
   "digitalocean": {
     "domain": "digitalocean.com",
+    "domains": 1,
     "networks": 195,
-    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
-    "sha256": "623799c1173cd6f883033160e9ba089988e7f6f04267da4a3aba939c195a66d1",
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "19cb2ed0ca20a1f283bcc449b876014e967a9821a896a9380df71f241d4ae4ec",
     "sources": {
       "community": {
-        "networks": 170,
         "sha256": "858579f017707579669db18ae8efd3215cb474cf6d961e1a7f4ed791baef8830",
         "url": "https://podkop.b-cdn.net/digitalocean.srs"
       },
       "tachyon": {
-        "networks": 195,
         "sha256": "45e7ffc90501ee91255241327d14308284f812f96b05e5607a7115925b066ec3",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/digitalocean.srs"
       }
     }
   },
-  "hetzner": {
-    "domain": "hetzner.com",
-    "networks": 96,
-    "recipe": "ea1ad5ac772a1bd6b28bd1ec1d2b25366368f9fa57406d4fcda46ac2dc72ccb1",
-    "sha256": "6c1ee9f5d81c9460e212d060f06f9b6b2c6a6737c800c61ce151cd5a74903a90",
+  "discord": {
+    "domain": null,
+    "domains": 29,
+    "networks": 468,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "13c645f3accd952136fba249b83f0e7f22cc8e69e282d0e0deeebef608c4e0fd",
     "sources": {
       "community": {
-        "networks": 82,
+        "sha256": "516b6812514646a8e740ed37c474407583a95d469881ec600a4f421a58d01a06",
+        "url": "https://podkop.b-cdn.net/discord.srs"
+      },
+      "tachyon": {
+        "sha256": "5918f8555ae1b6be00f90ee367c5db7c7c7f08649d524d6c5534217a7acbf347",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/discord.srs"
+      }
+    }
+  },
+  "geoblock": {
+    "domain": null,
+    "domains": 1461,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "c7dd06bcdaa07bf4a430a67ccc812187c68d3d4f9280ac162645d4714f003f77",
+    "sources": {
+      "community": {
+        "sha256": "2f041e1797e4e8b8ec2b7a816a602b8fe3153bf0b3714d023a62747bf4672b71",
+        "url": "https://podkop.b-cdn.net/geoblock.srs"
+      },
+      "tachyon": {
+        "sha256": "452323be6e6f130e5f7fbba10efc11251f3d03da1ec785c831e4fecb1bdb3de3",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/geoblock.srs"
+      }
+    }
+  },
+  "google_ai": {
+    "domain": null,
+    "domains": 67,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "906d245bfbb66c10ee09985d8ca0145ebcf5d550af18ccd287bbadc417ad8e1f",
+    "sources": {
+      "community": {
+        "sha256": "37dbf43fb9fc326ef32e85703a0eba131c3a7580b67d44f305693a057f9c25a4",
+        "url": "https://podkop.b-cdn.net/google_ai.srs"
+      },
+      "tachyon": {
+        "sha256": "edbd52780e14d802e1eb9c80774e933ac0f13f843c2135de2ca6038ae3741e8e",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/google_ai.srs"
+      }
+    }
+  },
+  "google_play": {
+    "domain": null,
+    "domains": 31,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "3409b96037d63ce577232cf25b6b214d876f1390694306f5454f615a8ea08323",
+    "sources": {
+      "community": {
+        "sha256": "e823a3ea075cc8adff83f60bfef37f0ad935067d59b5fd26971be5e07ad71a6c",
+        "url": "https://podkop.b-cdn.net/google_play.srs"
+      },
+      "tachyon": {
+        "sha256": "02c73f25604355aa810b851f44e45f902541d9917251484f9094b3e5110ade40",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/google_play.srs"
+      }
+    }
+  },
+  "hdrezka": {
+    "domain": null,
+    "domains": 26,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "621bd9e7028dfedcd491ead0406a15a2db061e9a19f7567f3397ae7eadecd9be",
+    "sources": {
+      "community": {
+        "sha256": "f8f6405d2c8e0ed196da65250c38d451d54ed03898cc6798223883a2aa07314a",
+        "url": "https://podkop.b-cdn.net/hdrezka.srs"
+      },
+      "tachyon": {
+        "sha256": "cfac9bf6a78a98ce30ba897d359c3e531834a2dd81de6393a6356f43c9f97e65",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/hdrezka.srs"
+      }
+    }
+  },
+  "hetzner": {
+    "domain": "hetzner.com",
+    "domains": 1,
+    "networks": 96,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "5201a653db1d93dcf0662df6758dd27a89e6d70b19d8df0c44272f4825350bcb",
+    "sources": {
+      "community": {
         "sha256": "7cbc75b93d4bc27eb69eba4cd679c99bccd33cac938cac6fc0f1268a2ff77b53",
         "url": "https://podkop.b-cdn.net/hetzner.srs"
       },
       "tachyon": {
-        "networks": 95,
         "sha256": "10002bdf5c4b7eb10f6a05902967e2538e36d8c08cf4e71371d6aac7803ac479",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/hetzner.srs"
+      }
+    }
+  },
+  "meta": {
+    "domain": null,
+    "domains": 492,
+    "networks": 125,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "24bfffb85ea1663c4480169696eb33d86b2ef18ba816fde09529d6591a169c5e",
+    "sources": {
+      "community": {
+        "sha256": "0c85419410a3e51a88ae9c6a1d3925587ccb56846216fdedb7542ec81cdb1fc3",
+        "url": "https://podkop.b-cdn.net/meta.srs"
+      },
+      "tachyon": {
+        "sha256": "620a299f9c94db25f0ad843ebfd0c8aadec54ca2a0e7a842e2915c69a5e0bff1",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/meta.srs"
+      }
+    }
+  },
+  "news": {
+    "domain": null,
+    "domains": 309,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "55f2849df79897180a4e2551f8d8608512a42086d0d8783fbd83c82b7781031c",
+    "sources": {
+      "community": {
+        "sha256": "c89648d6f274147073a706f5bd23cd8c5dd493764cf0dcfb4f6dbeb289308ea1",
+        "url": "https://podkop.b-cdn.net/news.srs"
+      },
+      "tachyon": {
+        "sha256": "fc3e69ff4eac4f87928d0065e3f5f4718912f70910f19f1a019aad358f460a75",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/news.srs"
+      }
+    }
+  },
+  "ovh": {
+    "domain": null,
+    "domains": 1,
+    "networks": 801,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "82d977485d703dfa016c49ebd6c960490d600dacebfa2f0e6703785f7c78fcfd",
+    "sources": {
+      "community": {
+        "sha256": "2fe2c20de442e640ff45f56b164a7a16c3d3455f9e6fdc8c858af46fd3cb79a6",
+        "url": "https://podkop.b-cdn.net/ovh.srs"
+      },
+      "tachyon": {
+        "sha256": "ca00c80756563b796b22a41fb035a54c94943e2478449c3682066f44e163bbe7",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ovh.srs"
+      }
+    }
+  },
+  "porn": {
+    "domain": null,
+    "domains": 6675,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "5ab1473e620ae923de29c1ad7d9522727d99023354277f3893cd41bfa48deb07",
+    "sources": {
+      "community": {
+        "sha256": "7f7d514ef002cf9d92125759955404703b0b50b194dde52df9f8030352d99e86",
+        "url": "https://podkop.b-cdn.net/porn.srs"
+      },
+      "tachyon": {
+        "sha256": "ad13ea6ee96817ace81308b657a10ac8eb653231ef694946b98cd8f30773721b",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/porn.srs"
+      }
+    }
+  },
+  "roblox": {
+    "domain": null,
+    "domains": 52,
+    "networks": 7,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "f2f59f1bca2102c62235d5c5dd7563fee5c018ed077a0a5dd7f294f3b7a6f41f",
+    "sources": {
+      "community": {
+        "sha256": "aaae11347e4ded3882ed1185cbb87cdc2001b9405c209d134fcfd55fd006492d",
+        "url": "https://podkop.b-cdn.net/roblox.srs"
+      },
+      "tachyon": {
+        "sha256": "5d6ec3853516b920711e4bbb49375926e5a7ee0c7e86748985f4f96f6ddfe3a1",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/roblox.srs"
+      }
+    }
+  },
+  "russia_inside": {
+    "domain": null,
+    "domains": 73820,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "517b204aed26334f2368acc15502ec97a87f1e0927bf8f2457c4ad0c773faa6b",
+    "sources": {
+      "community": {
+        "sha256": "b14105d17273ed6084334bf6fa1a781a5e95d66c2fff1f345c4cd8fe1836dc7b",
+        "url": "https://podkop.b-cdn.net/russia_inside.srs"
+      },
+      "tachyon": {
+        "sha256": "98405206295b4b1d4a28baf1e92fc8e4e9d8602d1911b383b8b9bfeea55a36c2",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/russia_inside.srs"
+      }
+    }
+  },
+  "russia_outside": {
+    "domain": null,
+    "domains": 458,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "4153992a2c63a0be9b7457d0f9b3bc3bdd91970fa955bec43efcc91e5be93b18",
+    "sources": {
+      "community": {
+        "sha256": "792f961204ca9bd7d7438888e77ab673dc82ebfce82662267cb8181bf04d2a30",
+        "url": "https://podkop.b-cdn.net/russia_outside.srs"
+      },
+      "tachyon": {
+        "sha256": "aede0d675309db2639f0424a8f5e97d9c03daaacf91dae3c34be292cf4a067ef",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/russia_outside.srs"
+      }
+    }
+  },
+  "telegram": {
+    "domain": null,
+    "domains": 27,
+    "networks": 14,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "788b61208e0c2867fda4c3463c36fcbbc602d47b0825c7e5c41862477b90f59c",
+    "sources": {
+      "community": {
+        "sha256": "87f6bf28fd5586329abfeb4a856a7515df6ab852e2b39a2c26266881e2f38ba6",
+        "url": "https://podkop.b-cdn.net/telegram.srs"
+      },
+      "tachyon": {
+        "sha256": "a8462f5295cc8f77ca8801feee99019f9a87471ae1be9285e2d3bf230aba0cf1",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/telegram.srs"
+      }
+    }
+  },
+  "tiktok": {
+    "domain": null,
+    "domains": 46,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "9d13cd185196dfe7dc2a5b4820d8d4a289c75409fee2deeb9c8cfb7ae413b706",
+    "sources": {
+      "community": {
+        "sha256": "353fdd658bd48c88885a2ff97ec27da30934c28f43172fb003a7c5e58392002d",
+        "url": "https://podkop.b-cdn.net/tiktok.srs"
+      },
+      "tachyon": {
+        "sha256": "3f044543f04b32355152a9dc19c2dab38916be48f161344dfe686e22cf0265d9",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/tiktok.srs"
+      }
+    }
+  },
+  "twitter": {
+    "domain": null,
+    "domains": 28,
+    "networks": 20,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "68e63b6a3f6cde769bbd958e5970a2122f1b7eb0f0e38e4527e7ed2cb77382b3",
+    "sources": {
+      "community": {
+        "sha256": "f31736c1c591fd5d4dc80a0cd97a7f4285da863a0125216b48552244bbf4adf8",
+        "url": "https://podkop.b-cdn.net/twitter.srs"
+      },
+      "tachyon": {
+        "sha256": "f2e1fd3221b9a9aaa37c5652a9420a1fcc1d20f14e6bca2ee1ab1b5aa74be4cc",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/twitter.srs"
+      }
+    }
+  },
+  "ukraine_inside": {
+    "domain": null,
+    "domains": 2890,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "3d26b5d8e5cc8a1b53e588bbeec2eaae6fd5d2f7ebf421eb435741a2e3c9fce7",
+    "sources": {
+      "community": {
+        "sha256": "751273b54bc575c92b3a4599abe4205f2d9c7fd4da3e55dd4050b8f6e03d84d9",
+        "url": "https://podkop.b-cdn.net/ukraine_inside.srs"
+      },
+      "tachyon": {
+        "sha256": "e64dfd60d05b9d5f4f7281b6b10b0f4025c8c2a867f4af3cde2bdb4dca8d5c23",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ukraine_inside.srs"
+      }
+    }
+  },
+  "youtube": {
+    "domain": null,
+    "domains": 184,
+    "networks": 0,
+    "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
+    "sha256": "48f63b2efb7fc1ff7422c63081acf4f0b5b14a98929cd903021fd18abaae0dc2",
+    "sources": {
+      "community": {
+        "sha256": "dd90c07b226531bd4b4b10d53abb0f8812d2e51c01d98491c38f4b44e1449bf6",
+        "url": "https://podkop.b-cdn.net/youtube.srs"
+      },
+      "tachyon": {
+        "sha256": "41e3fcb3ea512e2c38527cdfeb3b43dd9bc8c326bfa987e2096db8fe87449d60",
+        "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/youtube.srs"
       }
     }
   }

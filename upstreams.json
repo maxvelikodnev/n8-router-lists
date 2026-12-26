@@ -4,8 +4,28 @@
     "community": "https://podkop.b-cdn.net/{id}.srs"
   },
   "services": {
+    "anime": null,
+    "block": null,
+    "cloudflare": null,
     "cloudfront": "cloudfront.net",
     "digitalocean": "digitalocean.com",
-    "hetzner": "hetzner.com"
+    "discord": null,
+    "geoblock": null,
+    "google_ai": null,
+    "google_play": null,
+    "hdrezka": null,
+    "hetzner": "hetzner.com",
+    "meta": null,
+    "news": null,
+    "ovh": null,
+    "porn": null,
+    "roblox": null,
+    "russia_inside": null,
+    "russia_outside": null,
+    "telegram": null,
+    "tiktok": null,
+    "twitter": null,
+    "ukraine_inside": null,
+    "youtube": null
   }
 }
