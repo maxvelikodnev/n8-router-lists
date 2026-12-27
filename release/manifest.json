@@ -87,33 +87,33 @@
   "discord": {
     "domain": null,
     "domains": 29,
-    "networks": 468,
+    "networks": 899,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "13c645f3accd952136fba249b83f0e7f22cc8e69e282d0e0deeebef608c4e0fd",
+    "sha256": "12fcfe7f192f93e94e3005599be3c04a72c9e10787b4ce02130a83c2731caf90",
     "sources": {
       "community": {
         "sha256": "516b6812514646a8e740ed37c474407583a95d469881ec600a4f421a58d01a06",
         "url": "https://podkop.b-cdn.net/discord.srs"
       },
       "tachyon": {
-        "sha256": "5918f8555ae1b6be00f90ee367c5db7c7c7f08649d524d6c5534217a7acbf347",
+        "sha256": "8d273b3589d30b9029d73d96f8c29afb58b921443c9b0ea569c9e9098e77f646",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/discord.srs"
       }
     }
   },
   "geoblock": {
     "domain": null,
-    "domains": 1461,
+    "domains": 1473,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "c7dd06bcdaa07bf4a430a67ccc812187c68d3d4f9280ac162645d4714f003f77",
+    "sha256": "c4daeaf02bd4702295d2a8efd93edce2e90ec8512e9fd83b5ca290dfc003c5ef",
     "sources": {
       "community": {
         "sha256": "2f041e1797e4e8b8ec2b7a816a602b8fe3153bf0b3714d023a62747bf4672b71",
         "url": "https://podkop.b-cdn.net/geoblock.srs"
       },
       "tachyon": {
-        "sha256": "452323be6e6f130e5f7fbba10efc11251f3d03da1ec785c831e4fecb1bdb3de3",
+        "sha256": "e263a96a78a3143fe19b5fe33af434cec96f930caf4c331930617e2daf0bdb98",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/geoblock.srs"
       }
     }
@@ -308,16 +308,16 @@
   "telegram": {
     "domain": null,
     "domains": 27,
-    "networks": 14,
+    "networks": 15,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "788b61208e0c2867fda4c3463c36fcbbc602d47b0825c7e5c41862477b90f59c",
+    "sha256": "a65b667e914de695a963f199ca6001428ac25c8ab39cad0e4cf57c757eb2028f",
     "sources": {
       "community": {
         "sha256": "87f6bf28fd5586329abfeb4a856a7515df6ab852e2b39a2c26266881e2f38ba6",
         "url": "https://podkop.b-cdn.net/telegram.srs"
       },
       "tachyon": {
-        "sha256": "a8462f5295cc8f77ca8801feee99019f9a87471ae1be9285e2d3bf230aba0cf1",
+        "sha256": "9867cf89ff322cff483edfaeb56ab77217c2ff5443ef97df1f4d57aeed2c2955",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/telegram.srs"
       }
     }
