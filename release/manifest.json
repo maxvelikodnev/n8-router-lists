@@ -18,17 +18,17 @@
   },
   "block": {
     "domain": null,
-    "domains": 1034,
+    "domains": 1035,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "770186ef826499b1fe34eb417e722b7b259ca574cd827d3697f1a2b613782a4e",
+    "sha256": "a2e971c4842ced090aff21afa8a423419395e722a675cf7cf6839f8816b696b9",
     "sources": {
       "community": {
         "sha256": "12f30ee95cb5d6d3c0d0ad937b0b6aa2ef04ac1c553c2b048fcad106eec0429f",
         "url": "https://podkop.b-cdn.net/block.srs"
       },
       "tachyon": {
-        "sha256": "c09604d0017d32723377ec8059dec1560f3959268db922b9f84ce2608ced5645",
+        "sha256": "27cb692e9f050df83c5cad7a111ed74feada40d7afa2e89c29de650660f8856c",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/block.srs"
       }
     }
@@ -103,17 +103,17 @@
   },
   "geoblock": {
     "domain": null,
-    "domains": 1473,
+    "domains": 1485,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "c4daeaf02bd4702295d2a8efd93edce2e90ec8512e9fd83b5ca290dfc003c5ef",
+    "sha256": "86168c522fdf756cee67a399ed659b46c19625163488adae47f88efb9f351ecc",
     "sources": {
       "community": {
         "sha256": "2f041e1797e4e8b8ec2b7a816a602b8fe3153bf0b3714d023a62747bf4672b71",
         "url": "https://podkop.b-cdn.net/geoblock.srs"
       },
       "tachyon": {
-        "sha256": "e263a96a78a3143fe19b5fe33af434cec96f930caf4c331930617e2daf0bdb98",
+        "sha256": "1e3a7e9fb563c265319d1f867b9c3e8384d7bfacbb435c3ac97701fa72849881",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/geoblock.srs"
       }
     }
@@ -223,16 +223,16 @@
   "ovh": {
     "domain": null,
     "domains": 1,
-    "networks": 803,
+    "networks": 806,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "ba2bfa2f3d5aae4a93ce4c827a8d82d6f9bb85ecbdf2dd48752981489328470e",
+    "sha256": "506c8b77667b92d0380aa939c821c790c4884a000e832746fe01ce52108efe21",
     "sources": {
       "community": {
         "sha256": "2fe2c20de442e640ff45f56b164a7a16c3d3455f9e6fdc8c858af46fd3cb79a6",
         "url": "https://podkop.b-cdn.net/ovh.srs"
       },
       "tachyon": {
-        "sha256": "c2bb51439c02fdaa5753c5fac0bb11bef225219d079a6d59a68bb380906f85af",
+        "sha256": "95b956fbf9101fb692f5e9712734cead55b9fc2d370bcef39ad894c93b3ebb0b",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ovh.srs"
       }
     }
@@ -273,17 +273,17 @@
   },
   "russia_inside": {
     "domain": null,
-    "domains": 73820,
+    "domains": 73832,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "517b204aed26334f2368acc15502ec97a87f1e0927bf8f2457c4ad0c773faa6b",
+    "sha256": "c04898d1bdfd069305e111113abb9ea2b993b8056dfd02fd96470642f1c1a05f",
     "sources": {
       "community": {
         "sha256": "b14105d17273ed6084334bf6fa1a781a5e95d66c2fff1f345c4cd8fe1836dc7b",
         "url": "https://podkop.b-cdn.net/russia_inside.srs"
       },
       "tachyon": {
-        "sha256": "98405206295b4b1d4a28baf1e92fc8e4e9d8602d1911b383b8b9bfeea55a36c2",
+        "sha256": "1674cb5c8b8eff62d9e80c7338c23ef5a17ef2c84e1dac6a8876d050ff7e3f9c",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/russia_inside.srs"
       }
     }
@@ -324,17 +324,17 @@
   },
   "tiktok": {
     "domain": null,
-    "domains": 46,
+    "domains": 50,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "9d13cd185196dfe7dc2a5b4820d8d4a289c75409fee2deeb9c8cfb7ae413b706",
+    "sha256": "1e39d146947b0c3d47b2c2041f05fb4e904e4f8f7aef616d04a8342d2e068d4d",
     "sources": {
       "community": {
         "sha256": "353fdd658bd48c88885a2ff97ec27da30934c28f43172fb003a7c5e58392002d",
         "url": "https://podkop.b-cdn.net/tiktok.srs"
       },
       "tachyon": {
-        "sha256": "3f044543f04b32355152a9dc19c2dab38916be48f161344dfe686e22cf0265d9",
+        "sha256": "47a210d1d46af9123a99f98f19136912b9374c015ea5f83a647bdbe7a933e461",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/tiktok.srs"
       }
     }
