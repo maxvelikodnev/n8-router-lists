@@ -189,16 +189,16 @@
   "meta": {
     "domain": null,
     "domains": 492,
-    "networks": 125,
+    "networks": 124,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "24bfffb85ea1663c4480169696eb33d86b2ef18ba816fde09529d6591a169c5e",
+    "sha256": "12310aa96e708bcd6ae8f9165ff8da38b035424fc5faf099989bd2986fc33e27",
     "sources": {
       "community": {
         "sha256": "0c85419410a3e51a88ae9c6a1d3925587ccb56846216fdedb7542ec81cdb1fc3",
         "url": "https://podkop.b-cdn.net/meta.srs"
       },
       "tachyon": {
-        "sha256": "620a299f9c94db25f0ad843ebfd0c8aadec54ca2a0e7a842e2915c69a5e0bff1",
+        "sha256": "1cbeee0359693fc5de20c13e2bece8f8b91d1d38a224e4c4bc39e86cc4671e93",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/meta.srs"
       }
     }
@@ -239,17 +239,17 @@
   },
   "porn": {
     "domain": null,
-    "domains": 6675,
+    "domains": 6676,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "5ab1473e620ae923de29c1ad7d9522727d99023354277f3893cd41bfa48deb07",
+    "sha256": "c6bbb022af74a6b799bd41654d71869241b84bdfb3d13c83da758f1a1ee7fb13",
     "sources": {
       "community": {
         "sha256": "7f7d514ef002cf9d92125759955404703b0b50b194dde52df9f8030352d99e86",
         "url": "https://podkop.b-cdn.net/porn.srs"
       },
       "tachyon": {
-        "sha256": "ad13ea6ee96817ace81308b657a10ac8eb653231ef694946b98cd8f30773721b",
+        "sha256": "c92b9e3a34667bdb4cb10325f47362282585af2a97d2b3d3c9d1be8f65c50145",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/porn.srs"
       }
     }
