@@ -223,16 +223,16 @@
   "ovh": {
     "domain": null,
     "domains": 1,
-    "networks": 802,
+    "networks": 807,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "df725e8521a463bde55666249b773c5a196e708291a5495fa2f50e3f0a6bc6d6",
+    "sha256": "d77fc34554bea7b1a0a6467e8cf5eef3642f37810081e7fb34bd69c6850fe1dd",
     "sources": {
       "community": {
         "sha256": "2fe2c20de442e640ff45f56b164a7a16c3d3455f9e6fdc8c858af46fd3cb79a6",
         "url": "https://podkop.b-cdn.net/ovh.srs"
       },
       "tachyon": {
-        "sha256": "b4045dcacefe1d0d4a8ef16541898e045adedca62e3b30eb561bc19ff94fed76",
+        "sha256": "2545d53310793185500e98510b4724c98e7b13b4b8dccc31d95adb43c706419a",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ovh.srs"
       }
     }
