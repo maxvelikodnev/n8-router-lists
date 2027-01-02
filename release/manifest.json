@@ -18,17 +18,17 @@
   },
   "block": {
     "domain": null,
-    "domains": 1035,
+    "domains": 1037,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "a2e971c4842ced090aff21afa8a423419395e722a675cf7cf6839f8816b696b9",
+    "sha256": "31b7e657fa52c0388936c23046a673c68b68ea462110b6809b83f1e0ad07554a",
     "sources": {
       "community": {
         "sha256": "12f30ee95cb5d6d3c0d0ad937b0b6aa2ef04ac1c553c2b048fcad106eec0429f",
         "url": "https://podkop.b-cdn.net/block.srs"
       },
       "tachyon": {
-        "sha256": "27cb692e9f050df83c5cad7a111ed74feada40d7afa2e89c29de650660f8856c",
+        "sha256": "b09e4cb77f2e793d2ae5f75fcd3b1f88c3fe7ca474171a0d1e7dda716ed92d5a",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/block.srs"
       }
     }
@@ -273,17 +273,17 @@
   },
   "russia_inside": {
     "domain": null,
-    "domains": 73832,
+    "domains": 73790,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "c04898d1bdfd069305e111113abb9ea2b993b8056dfd02fd96470642f1c1a05f",
+    "sha256": "27c75040485e51719058ec44152dbcd6c09433ef2d56649680b5294355b0377f",
     "sources": {
       "community": {
         "sha256": "b14105d17273ed6084334bf6fa1a781a5e95d66c2fff1f345c4cd8fe1836dc7b",
         "url": "https://podkop.b-cdn.net/russia_inside.srs"
       },
       "tachyon": {
-        "sha256": "1674cb5c8b8eff62d9e80c7338c23ef5a17ef2c84e1dac6a8876d050ff7e3f9c",
+        "sha256": "4a65de760ec3fa5bbb6c33ecd951141ca2991091db3d7d17669039fa368d5217",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/russia_inside.srs"
       }
     }
@@ -358,17 +358,17 @@
   },
   "ukraine_inside": {
     "domain": null,
-    "domains": 2893,
+    "domains": 2894,
     "networks": 0,
     "recipe": "e20c4a082e9d450b3a2180bb59150af2b266713a88190228da38ae7e8386b3a9",
-    "sha256": "a06d81e4909575451d2430bf92063d44dbba725801c1baceb25e19faee721100",
+    "sha256": "9676a3d8d249f70db321fe7104ca3c3f2ccceb1cdea28716747972e1c2440014",
     "sources": {
       "community": {
         "sha256": "751273b54bc575c92b3a4599abe4205f2d9c7fd4da3e55dd4050b8f6e03d84d9",
         "url": "https://podkop.b-cdn.net/ukraine_inside.srs"
       },
       "tachyon": {
-        "sha256": "161f11ce2415cc75fbe4aebffffed3a879da7ca9a2bdd199372c1ad4057c1abd",
+        "sha256": "753bcbc1227ea4405d53a42921ef0aa7e01193438b06efb6cf2adc300d43a8bd",
         "url": "https://raw.githubusercontent.com/Dushnilin/tachyon-lists/main/release/sing-box/ukraine_inside.srs"
       }
     }
